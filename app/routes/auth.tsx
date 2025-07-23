@@ -4,7 +4,7 @@ import { usePuterStore } from "~/lib/puter";
 
 export const meta = () => [
   {
-    title: "resumeai | Auth",
+    title: "Resumeai | Auth",
   },
   {
     name: "description",
