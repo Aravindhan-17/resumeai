@@ -1,5 +1,4 @@
-import { AIResponseFormat } from "constants";
-import { prepareInstructions } from "constants";
+import { prepareInstructions, AIResponseFormat } from "constants";
 import React, { useState, type FormEvent } from "react";
 import { useNavigate } from "react-router";
 import FileUploader from "~/components/FileUploader";
@@ -63,6 +62,7 @@ const Upload = () => {
 
     setStatusText("Preparing data...");
     const uuid = generateUUID();
+
     const data = {
       id: uuid,
       resumePath: uploadedFile.path,
