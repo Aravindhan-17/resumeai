@@ -136,7 +136,6 @@ const Upload = () => {
                   name="company-name"
                   placeholder="Company Name"
                   id="company-name"
-                  required
                 />
               </div>
               <div className="form-div">
@@ -146,7 +145,6 @@ const Upload = () => {
                   name="job-title"
                   placeholder="Job Title"
                   id="job-title"
-                  required
                 />
               </div>
               <div className="form-div">
@@ -156,7 +154,6 @@ const Upload = () => {
                   name="job-description"
                   placeholder="Job Description"
                   id="job-description"
-                  required
                 />
               </div>
               <div className="form-div">
